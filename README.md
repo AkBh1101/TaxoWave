@@ -1,4 +1,4 @@
-# TaxoWave — eDNA Taxonomy & Biodiversity Platform
+# TaxoWave - eDNA Taxonomy & Biodiversity Platform
 
 Classifies taxonomic diversity and assesses marine biodiversity from
 environmental DNA (eDNA) recovered from Arabian Sea water samples — and,
